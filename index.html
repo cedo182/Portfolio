@@ -4,18 +4,60 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cedrick Okwara — Web Developer</title>
+
+    <!-- SEO & Social Share -->
+    <meta name="description" content="Portfolio of Cedrick Okwara — Web Developer & English Teacher based in Kenya. Building full-stack web applications with JavaScript, Node.js, and MySQL.">
+    <meta property="og:title" content="Cedrick Okwara — Web Developer">
+    <meta property="og:description" content="I build practical web apps that solve everyday problems — from tracking money to running a laundry business.">
+    <meta property="og:image" content="assets/profile.jpg">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <!-- ===== COVER PAGE ===== -->
     <section class="cover" id="cover">
-        <div class="cover-inner">
-            <img src="assets/profile.jpg" alt="Cedrick Okwara" class="cover-photo">
-            <p class="eyebrow">Web Developer &amp; English Teacher</p>
-            <h1>Cedrick Okwara</h1>
-            <p class="tagline">I build practical web apps that solve everyday problems — from tracking money to running a laundry business.</p>
-            <a href="#contents" class="btn btn-primary">Enter portfolio ↓</a>
+        <div class="cover-grid">
+            <div class="cover-text">
+                <p class="eyebrow">Web Developer &amp; English Teacher</p>
+                <h1>Cedrick Okwara</h1>
+                <p class="typing-line">
+                    I am a <span id="typing-text"></span><span class="cursor">|</span>
+                </p>
+                <p class="tagline">I build practical web apps that solve everyday problems — from tracking money to running a laundry business.</p>
+                <p class="availability"><span class="pulse-dot"></span> Available for freelance &amp; full-time roles</p>
+                <div class="hero-actions">
+                    <a href="#contents" class="btn btn-primary">Enter Portfolio ↓</a>
+                    <a href="assets/Cedrick-Okwara-CV.pdf" download class="btn btn-outline">Download CV</a>
+                </div>
+            </div>
+            <div class="cover-visual">
+                <div class="photo-glow"></div>
+                <img src="assets/profile.jpg" alt="Cedrick Okwara" class="cover-photo">
+            </div>
+        </div>
+
+        <div class="marquee">
+            <div class="marquee-track">
+                <span>JavaScript</span><span>•</span>
+                <span>Node.js</span><span>•</span>
+                <span>MySQL</span><span>•</span>
+                <span>HTML5</span><span>•</span>
+                <span>CSS3</span><span>•</span>
+                <span>Canvas API</span><span>•</span>
+                <span>Git &amp; GitHub</span><span>•</span>
+                <span>Responsive Design</span><span>•</span>
+                <span>JavaScript</span><span>•</span>
+                <span>Node.js</span><span>•</span>
+                <span>MySQL</span><span>•</span>
+                <span>HTML5</span><span>•</span>
+                <span>CSS3</span><span>•</span>
+                <span>Canvas API</span><span>•</span>
+                <span>Git &amp; GitHub</span><span>•</span>
+                <span>Responsive Design</span><span>•</span>
+            </div>
         </div>
     </section>
 
@@ -27,16 +69,90 @@
             <nav>
                 <ul>
                     <li><a href="#about">About</a></li>
-                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#journey">Journey</a></li>
                     <li><a href="#projects">Projects</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
         </header>
 
+        <!-- STATS -->
+        <section class="stats reveal">
+            <div class="stat">
+                <strong>3+</strong>
+                <span>Projects Built</span>
+            </div>
+            <div class="stat">
+                <strong>1</strong>
+                <span>Live Client System</span>
+            </div>
+            <div class="stat">
+                <strong>Full-Stack</strong>
+                <span>JS &amp; MySQL</span>
+            </div>
+            <div class="stat">
+                <strong>Open</strong>
+                <span>To Work</span>
+            </div>
+        </section>
+
         <section id="about">
             <h2>About Me</h2>
             <p>I'm a web developer and English teacher based in Kenya. I build full-stack applications with JavaScript and Node.js, backed by MySQL, and I enjoy turning real business problems into working software. I'm currently developing a street racing game in my spare time.</p>
+        </section>
+
+        <section id="services">
+            <h2>What I Do</h2>
+            <div class="services-grid">
+                <article class="service-card reveal">
+                    <div class="service-icon">⚡</div>
+                    <h3>Web Applications</h3>
+                    <p>Custom tools, dashboards, and management systems built to solve real business problems.</p>
+                </article>
+                <article class="service-card reveal">
+                    <div class="service-icon">🎨</div>
+                    <h3>Frontend Development</h3>
+                    <p>Responsive layouts, clean UI, and interactive features that feel fast and intuitive.</p>
+                </article>
+                <article class="service-card reveal">
+                    <div class="service-icon">🗄️</div>
+                    <h3>Backend &amp; Databases</h3>
+                    <p>Node.js APIs, MySQL data modeling, and reliable server-side logic.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- JOURNEY / TIMELINE -->
+        <section id="journey">
+            <h2>My Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <span class="timeline-year">2024</span>
+                    <h3>Started building with JavaScript</h3>
+                    <p>Learned HTML, CSS, and JavaScript, and began turning small ideas into working pages.</p>
+                </div>
+                <div class="timeline-item reveal">
+                    <span class="timeline-year">2025</span>
+                    <h3>Built Pesa Track</h3>
+                    <p>Created a full-stack money tracker with Node.js and MySQL for individuals and business owners.</p>
+                </div>
+                <div class="timeline-item reveal">
+                    <span class="timeline-year">2025</span>
+                    <h3>Delivered Laundry Management System</h3>
+                    <p>Built and deployed a live management system for a laundry business in Kilifi.</p>
+                </div>
+                <div class="timeline-item reveal">
+                    <span class="timeline-year">2026</span>
+                    <h3>Developing Street Racing Game</h3>
+                    <p>Building a browser game with JavaScript and Canvas, adding missions and features.</p>
+                </div>
+                <div class="timeline-item reveal">
+                    <span class="timeline-year">Now</span>
+                    <h3>Open to new opportunities</h3>
+                    <p>Available for freelance projects and full-time web developer roles.</p>
+                </div>
+            </div>
         </section>
 
         <section id="skills">
@@ -56,7 +172,14 @@
         <section id="projects">
             <h2>Projects</h2>
 
-            <article class="project featured reveal">
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+                <button class="filter-btn" data-filter="client">Client Work</button>
+                <button class="filter-btn" data-filter="game">Game</button>
+            </div>
+
+            <article class="project featured reveal" data-category="fullstack">
                 <img src="assets/pesa-track.jpg.png" alt="Pesa Track screenshot" class="project-image">
                 <span class="tag-badge">Full-stack</span>
                 <h3>Pesa Track</h3>
@@ -69,7 +192,7 @@
                 <a href="https://github.com/Cedo182/pesa-track" class="project-link">View on GitHub →</a>
             </article>
 
-            <article class="project reveal">
+            <article class="project reveal" data-category="client">
                 <img src="assets/laundry.jpg" alt="Laundry Management System screenshot" class="project-image">
                 <span class="tag-badge">Client work</span>
                 <h3>Laundry Management System</h3>
@@ -81,7 +204,7 @@
                 <a href="https://github.com/Cedo182/laundry-management-system" class="project-link">View on GitHub →</a>
             </article>
 
-            <article class="project reveal">
+            <article class="project reveal" data-category="game">
                 <img src="assets/game.jpg.png" alt="Street Racing Game screenshot" class="project-image">
                 <span class="tag-badge">In progress</span>
                 <h3>Street Racing Game</h3>
@@ -97,6 +220,7 @@
 
         <section id="contact">
             <h2>Contact</h2>
+
             <div class="contact-grid">
                 <a href="mailto:cedrickokwara@gmail.com" class="contact-card">
                     <span class="contact-label">Email</span>
@@ -111,14 +235,41 @@
                     <span>github.com/Cedo182</span>
                 </a>
             </div>
+
+            <!-- CONTACT FORM -->
+            <form class="contact-form" id="contact-form">
+                <div class="form-row">
+                    <label>
+                        Name
+                        <input type="text" name="name" placeholder="Your name" required>
+                    </label>
+                    <label>
+                        Email
+                        <input type="email" name="email" placeholder="your@email.com" required>
+                    </label>
+                </div>
+                <label>
+                    Message
+                    <textarea name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+                </label>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta reveal">
+            <h2>Let's Work Together</h2>
+            <p>Have a project in mind or a role to fill? I'd love to hear about it.</p>
+            <a href="mailto:cedrickokwara@gmail.com" class="btn btn-primary">Email Me</a>
         </section>
 
         <footer>
-            <p>© 2026 Cedrick Okwara</p>
+            <p>© 2026 Cedrick Okwara — Built with HTML, CSS &amp; JavaScript</p>
         </footer>
 
     </div>
 
+    <button id="back-to-top" title="Back to top">↑</button>
     <script src="js/main.js"></script>
 </body>
 </html>
